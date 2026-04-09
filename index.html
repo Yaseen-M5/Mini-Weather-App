@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App M5</title>
+    <!-- Google Fonts & Lucide Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+        
+</head>
+<body>
+
+<div id="app">
+    <div class="search-container">
+        <input type="text" id="city-input" placeholder="Search city..." autofocus>
+        <button id="search-btn">Search</button>
+    </div>
+
+    <div class="unit-toggle">
+        <button class="unit-btn active" id="btn-c" onclick="setUnit('C')">°C</button>
+        <button class="unit-btn" id="btn-f" onclick="setUnit('F')">°F</button>
+    </div>
+
+    <div id="loading">Updating weather...</div>
+    <div id="error-msg"></div>
+
+    <div id="main-card">
+        <div class="city-name" id="city-label"></div>
+        <div class="date-text" id="date-label"></div>
+        
+        <div class="temp-container">
+            <div id="w-icon"></div>
+            <div class="temp-big" id="w-temp"></div>
+        </div>
+        
+        <div class="desc" id="w-desc"></div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <i data-lucide="thermometer"></i>
+                <div class="stat-label">Feels</div>
+                <div class="stat-value" id="s-feels"></div>
+            </div>
+            <div class="stat-box">
+                <i data-lucide="droplets"></i>
+                <div class="stat-label">Humidity</div>
+                <div class="stat-value" id="s-hum"></div>
+            </div>
+            <div class="stat-box">
+                <i data-lucide="wind"></i>
+                <div class="stat-label">Wind</div>
+                <div class="stat-value" id="s-wind"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="forecast-row"></div>
+</div>
+<script src="appp.js"></script>
+</body>
+</html>
